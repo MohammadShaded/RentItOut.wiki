@@ -72,7 +72,9 @@ The **RentItOut** project is a peer-to-peer rental platform built with Node.js, 
 - **Model-Route-Controller Architecture**: The platform uses an MRC design pattern for efficient management and separation of concerns.
    - **Model Layer**: Contains logic for interacting with the MySQL database for users, items, rentals, and payments.
    - **Controller Layer**: Defines the business logic for each operation, managing data manipulation and API responses.
-   - **Route Layer**: Defines HTTP routes for the API, directing requests to the appropriate controllers.
+   - **Route Layer**: Defines HTTP routes for the API, directing requests to the appropriate controllers.  
+  
+![image](https://github.com/user-attachments/assets/09ced717-9c55-4cac-b950-27b9b935748e)
 
 ---
 ## Third-Party Integrations
@@ -125,4 +127,5 @@ s admins to view users by role and manage user access levels.
 
 ---
 ## Database Schema
+![schema-1](https://github.com/user-attachments/assets/f68840fd-d02f-4254-950c-631669a20663)
 

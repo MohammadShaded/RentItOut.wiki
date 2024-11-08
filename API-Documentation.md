@@ -6,7 +6,7 @@ functionalities.
 ***
 
 ### Apidog Documentation
-For detailed API documentation, visit: [API Documentation]()
+For detailed API documentation, visit: [API Documentation](https://tuomjfc04b.apidog.io/)
 
 
 

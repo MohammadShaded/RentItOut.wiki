@@ -11,7 +11,7 @@ For detailed API documentation, visit: [API Documentation](https://tuomjfc04b.ap
 
 
 ### Swagger Documentation
-You can also view the Swagger documentation by opening the swagger.html file located in the docs folder. Open the file in your web browser to explore the API endpoints and their details.
+You can also view the Swagger documentation by opening the `RentItOut Swagger.html` file located in the `docs` folder. Open the file in your web browser to explore the API endpoints and their details.
 
 
 

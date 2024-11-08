@@ -11,7 +11,7 @@
 - [Development Workflow](#Development-Workflow)
 - [Database Schema](#Database-Schema)
 - [API Documentation](./API-Documentation)
-- [API Documentation](./Installation)
+- [Installation](./Installation)
 
 
 
@@ -123,4 +123,6 @@ s admins to view users by role and manage user access levels.
 - **Development Branches:** Each new feature is developed in its branch and merged into the main branch through pull requests after review.  
 - **Collaboration:** With four team members, GitHub serves as the primary tool for collaboration, using GitHub Issues and pull requests to track progress and resolve bugs.
 
+---
+## Database Schema
 

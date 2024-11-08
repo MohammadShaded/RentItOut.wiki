@@ -1,4 +1,5 @@
 # RentItOut Wiki
+![download](https://github.com/user-attachments/assets/8dcec20e-65ae-4e43-adb2-763012a28109)
 
 ## Table of Contents
 
@@ -6,13 +7,12 @@
 - [Core Features](#Core-Features)
 - [Technology Stack](#Technology-Stack)
 - [Project Architecture](#Project-Architecture)
+- [Third-Party Integrations](#Third-Party-Integrations)
 - [API Documentation](./API-Documentation)
 - [Database Schema](./Database-Schema)
-- [Third-Party Integrations](./Third-Party-Integrations)
 - [Getting Started](./Getting-Started)
 - [Testing and Debugging](./Testing-and-Debugging)
 - [Development Workflow](./Development-Workflow)
-- [Future Enhancements](./Future-Enhancements)
 
 
 
@@ -76,3 +76,52 @@ The **RentItOut** project is a peer-to-peer rental platform built with Node.js, 
    - **Route Layer**: Defines HTTP routes for the API, directing requests to the appropriate controllers.
 
 ---
+## Third-Party Integrations
+
+1. **OAuth 2.0 for Google Login**:
+   - **Purpose**: Simplifies user onboarding by allowing sign-in with Google accounts, which adds a layer of convenience and security.
+   - **Integration**: Uses `passport-google-oauth20` to manage the OAuth 2.0 process, enabling users to log in without creating new credentials.
+
+2. **Matrix V2 API for Distance Calculations**:
+   - **Purpose**: Calculates accurate distances between users and items to facilitate location-based searching.
+   - **Integration**: Distance calculation is integrated with the rental and search functionalities, providing real-time data on item proximity, which is particularly helpful for finding local rentals.
+
+---
+## Platform Functionalities and API Overview
+
+### User Management
+
+- **Registration & Login**: Standard registration and email-password login, along with Google OAuth 2.0 login.
+- **Profile Management**: Users can view and update their profiles and add items to favorites.
+- **Password Recovery**: Secure password reset and recovery using email tokens.
+
+### Item Management
+
+- **Item CRUD**: Endpoints for creating, reading, updating, and deleting items, with added options for setting location, category, and availability status.
+- **Location-Based Filtering**: Allows users to search for items within a certain distance using real-time distance calculations from the Matrix V2 API.
+
+### Rental Management
+
+- **Create Rentals**: Endpoints to create rental transactions, including setting rental period, status updates, and canceling if needed.
+- **Rental Status Management**: Tracks rental statuses (active, completed, canceled) and provides status updates throughout the rental lifecycle.
+
+### Payment Processing
+
+- **Payment & Refunds**: Enables secure payments for rentals, with refund requests that admins can review and process.
+- **Transaction History**: Retrieves users’ payment history for completed rentals.
+
+### Admin Controls
+
+- **User Role Management**: Allow
+s admins to view users by role and manage user access levels.
+- **Flagged Content Moderation**: Admins can view and update the status of flagged content to maintain platform standards.
+- **Platform Analytics**: Provides insights into rentals, revenue, and user activity.
+---
+## Development Workflow
+### Branching Strategy:
+
+- **Main Branch:** Contains stable production-ready code.  
+- **Development Branches:** Each new feature is developed in its branch and merged into the main branch through pull requests after review.  
+- **Collaboration:** With four team members, GitHub serves as the primary tool for collaboration, using GitHub Issues and pull requests to track progress and resolve bugs.
+
+

@@ -8,11 +8,10 @@
 - [Technology Stack](#Technology-Stack)
 - [Project Architecture](#Project-Architecture)
 - [Third-Party Integrations](#Third-Party-Integrations)
+- [Development Workflow](#Development-Workflow)
+- [Database Schema](#Database-Schema)
 - [API Documentation](./API-Documentation)
-- [Database Schema](./Database-Schema)
-- [Getting Started](./Getting-Started)
-- [Testing and Debugging](./Testing-and-Debugging)
-- [Development Workflow](./Development-Workflow)
+- [API Documentation](./Installation)
 
 
 
